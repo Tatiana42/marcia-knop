@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marcia Knop Doces Finos · Brigadeiros e doces finos em Florianópolis</title>
+<meta name="description" content="Brigadeiros e doces finos em Florianópolis. Caixa Degustação, Especial Natal, doces para casamentos e eventos. Orçamento, encomenda e delivery em Floripa e região.">
+<link rel="canonical" href="https://www.marciaknop.com.br/">
+<meta property="og:title" content="Marcia Knop Doces Finos">
+<meta property="og:description" content="Doces com propósito e sofisticação em Florianópolis.">
+<meta property="og:image" content="https://www.marciaknop.com.br/img/o_degust.jpg">
+<meta property="og:url" content="https://www.marciaknop.com.br/">
+<meta name="theme-color" content="#0e2620">
+<link rel="icon" href="img/avatar.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap">
+<style>
+:root{--g:#0e2620;--g2:#163a30;--g3:#1f4a3e;--gold:#c9a45c;--gold2:#ecd49a;--cream:#f7f0e4;--ink:#22302b;--mut:#7d847f;--red:#9e2b2b}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',system-ui,sans-serif;background:var(--cream);color:var(--ink);font-weight:300;line-height:1.65}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.vib{font-family:'Great Vibes',cursive;font-weight:400}
+.kick{font-size:.7rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h2{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(2.2rem,4.6vw,3.5rem);line-height:1.08;margin:.6rem 0 1rem;color:var(--g)}
+h2 em{color:var(--gold)}
+.dark h2{color:var(--cream)}
+.lead{color:var(--mut);font-size:1.02rem;max-width:590px}
+.dark .lead{color:#b9c2bc}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--g);padding:1rem 1.6rem;border-radius:2px;border:0;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;transition:.3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(201,164,92,.9)}
+.btn.line{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold)}
+.btn.dk{background:var(--g);color:var(--gold2)}
+.btn svg{width:17px;height:17px;fill:currentColor}
+section{padding:110px 0;position:relative}
+.dark{background:var(--g);color:var(--cream)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s,transform 1s}
+.rv.in{opacity:1;transform:none}
+.orn{display:flex;align-items:center;gap:12px;color:var(--gold);justify-content:center;margin:0 auto 6px;width:180px}
+.orn:before,.orn:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.4s}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.brand .mk{width:44px;height:44px;border:1px solid var(--gold);display:grid;place-items:center;font-family:'Playfair Display';color:var(--gold2);font-size:.85rem;letter-spacing:.08em}
+.brand b{font-family:'Playfair Display';font-weight:400;font-size:1.25rem;line-height:1;display:block}
+.brand small{font-size:.56rem;letter-spacing:.42em;color:var(--gold)}
+nav ul{display:flex;gap:1.8rem;list-style:none;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#d8ddd9}
+nav.on{background:rgba(14,38,32,.92);backdrop-filter:blur(10px)}
+nav .mini{padding:.65rem 1.1rem}
+@media(max-width:960px){nav ul{display:none}}
+
+/* hero */
+.hero{min-height:100vh;background:radial-gradient(700px 520px at 70% 50%,#25574a 0%,var(--g) 65%);color:var(--cream);display:flex;align-items:center;overflow:hidden;padding:110px 0 70px}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hg{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;width:100%}
+.hero h1{font-family:'Playfair Display';font-weight:400;font-size:clamp(2.6rem,5.8vw,4.8rem);line-height:1.04}
+.hero h1 em{color:var(--gold2)}
+.hero h1 .vib{display:block;color:var(--gold);font-size:1.05em;line-height:1.15}
+.hero p{color:#c3ccc7;max-width:470px;margin:1.3rem 0 2rem;font-size:1.02rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.stats{display:flex;gap:30px;margin-top:34px}
+.stats b{display:block;font-family:'Playfair Display';font-size:2rem;font-weight:400;color:var(--gold2);line-height:1}
+.stats span{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#9aa79f}
+.jewel{position:relative;justify-self:center;width:min(440px,86vw);aspect-ratio:1/1}
+.jewel .ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(201,164,92,.35)}
+.jewel .ring.r2{inset:7%;border-style:dashed;animation:spin 60s linear infinite}
+.jewel .ring.r3{inset:-6%;border-color:rgba(201,164,92,.15)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.jewel .disc{position:absolute;inset:14%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px rgba(201,164,92,.25),0 40px 90px -20px #000,0 0 120px rgba(236,212,154,.25);animation:float 6s ease-in-out infinite}
+.jewel .disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+@keyframes float{50%{transform:translateY(-12px)}}
+.jewel .tag{position:absolute;right:-4%;bottom:12%;background:var(--cream);color:var(--g);padding:12px 16px;box-shadow:0 20px 40px -20px #000;transform:rotate(3deg)}
+.jewel .tag small{display:block;font-size:.6rem;letter-spacing:.3em;color:var(--gold);font-weight:700}
+.jewel .tag b{font-family:'Playfair Display';font-weight:400;font-style:italic;font-size:1.2rem}
+@media(max-width:900px){.hg{grid-template-columns:1fr}.jewel{order:-1;width:min(330px,80vw)}.stats{gap:20px}}
+
+/* vitrine */
+.vit{background:linear-gradient(180deg,var(--g) 0%,#0a1d18 100%)}
+.vg{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;margin-top:40px}
+.case{position:relative;aspect-ratio:1/1;border:1px solid rgba(201,164,92,.4);padding:16px;background:radial-gradient(circle at 50% 30%,#2a5a4c,#0b201a 70%)}
+.case:before{content:"";position:absolute;inset:6px;border:1px solid rgba(201,164,92,.18);pointer-events:none;z-index:2}
+.lensbox{position:relative;width:100%;height:100%;overflow:hidden;cursor:none;touch-action:none}
+.lensbox>img{width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.lens{position:absolute;width:170px;height:170px;border-radius:50%;border:3px solid var(--gold2);box-shadow:0 20px 40px rgba(0,0,0,.6),inset 0 0 20px rgba(0,0,0,.3);background-repeat:no-repeat;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.6);transition:opacity .25s,transform .25s}
+.lensbox:hover .lens,.lensbox.touch .lens{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.case .hint{position:absolute;left:50%;bottom:-38px;transform:translateX(-50%);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.spec .num{font-family:'Playfair Display';font-size:.9rem;color:var(--gold);letter-spacing:.2em}
+.spec h3{font-family:'Playfair Display';font-weight:400;font-size:clamp(2.2rem,4vw,3.2rem);color:var(--cream);line-height:1;margin:.4rem 0}
+.spec p{color:#b9c2bc;min-height:3.4em}
+.spec dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:18px 0 24px;font-size:.85rem;border-top:1px solid rgba(201,164,92,.25);padding-top:16px}
+.spec dt{color:var(--gold);letter-spacing:.16em;text-transform:uppercase;font-size:.66rem;font-weight:600;padding-top:3px}
+.spec dd{color:#e2e7e3}
+.thumbs{display:flex;gap:10px;margin-top:70px;overflow-x:auto;padding-bottom:10px;scrollbar-width:thin}
+.thumbs button{flex:none;width:84px;height:84px;border:1px solid rgba(201,164,92,.25);padding:4px;background:transparent;transition:.3s;opacity:.55}
+.thumbs button.on{opacity:1;border-color:var(--gold2);transform:translateY(-4px)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.vg{grid-template-columns:1fr}.lens{width:130px;height:130px}}
+
+/* natal */
+.natal{background:var(--cream)}
+.ng{display:grid;grid-template-columns:.95fr 1.05fr;gap:50px;align-items:center}
+.price{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0}
+.price button{border:1px solid #e3d6bd;background:#fff;padding:10px 6px;text-align:center;transition:.25s;color:var(--g)}
+.price button b{display:block;font-family:'Playfair Display';font-weight:500;font-size:1.25rem}
+.price button span{font-size:.72rem;color:var(--mut)}
+.price button.on{background:var(--g);border-color:var(--g);color:var(--gold2)}
+.price button.on span{color:#b9c2bc}
+.picks{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.picks button{border:0;background:transparent;padding:0;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.66rem;font-weight:600;color:var(--g);letter-spacing:.04em}
+.picks img{width:100%;aspect-ratio:1/1;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 8px 16px -10px rgba(0,0,0,.6);transition:.2s}
+.picks button:active img{transform:scale(.9)}
+.giftbox{position:relative;perspective:1200px}
+.gb{position:relative;background:linear-gradient(145deg,#13342b,#0b221c);padding:22px;box-shadow:0 50px 80px -40px rgba(14,38,32,.9)}
+.gb:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:26px;transform:translateX(-50%);background:linear-gradient(90deg,#8c1f22,#b83236,#8c1f22);opacity:.0;transition:.6s}
+.lid{position:absolute;inset:0;background:linear-gradient(145deg,#173f33,#0e2620);transform-origin:50% 0;transition:transform 1.4s cubic-bezier(.5,0,.2,1),opacity 1.4s;z-index:3;display:grid;place-items:center;border:1px solid rgba(201,164,92,.5);cursor:pointer}
+.lid:before,.lid:after{content:"";position:absolute;background:linear-gradient(90deg,#8c1f22,#c23a3e,#8c1f22)}
+.lid:before{left:50%;top:0;bottom:0;width:30px;transform:translateX(-50%)}
+.lid:after{top:50%;left:0;right:0;height:30px;transform:translateY(-50%);background:linear-gradient(180deg,#8c1f22,#c23a3e,#8c1f22)}
+.lid .lb{position:relative;z-index:2;background:var(--cream);color:var(--g);padding:16px 26px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.lid .lb small{display:block;font-size:.58rem;letter-spacing:.34em;color:var(--gold);font-weight:700}
+.lid .lb b{font-family:'Great Vibes';font-weight:400;font-size:2.1rem;line-height:1}
+.lid .lb span{display:block;font-size:.62rem;letter-spacing:.2em;margin-top:4px}
+.giftbox.open .lid{transform:rotateX(-110deg);opacity:0;pointer-events:none}
+.slots{display:grid;gap:6px}
+.slot{aspect-ratio:1/1;background:rgba(255,255,255,.06);border:1px solid rgba(201,164,92,.22);display:grid;place-items:center;overflow:hidden}
+.slot img{width:92%;height:92%;object-fit:cover;border-radius:50%;animation:drop .4s cubic-bezier(.3,1.5,.5,1)}
+@keyframes drop{from{transform:translateY(-40px) scale(.4);opacity:0}}
+.total{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px;gap:10px;flex-wrap:wrap}
+.total b{font-family:'Playfair Display';font-weight:500;font-size:2.2rem;color:var(--g);line-height:1}
+.total small{color:var(--mut);font-size:.8rem}
+.link{border:0;background:none;color:var(--mut);text-decoration:underline;font-size:.78rem}
+@media(max-width:900px){.ng{grid-template-columns:1fr}.picks{grid-template-columns:repeat(3,1fr)}}
+
+/* party calc */
+.calc{background:var(--g2)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.types{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 10px}
+.types button{background:transparent;border:1px solid rgba(201,164,92,.4);color:#e2e7e3;padding:.55rem 1rem;font-size:.78rem;letter-spacing:.08em}
+.types button.on{background:var(--gold);color:var(--g);border-color:var(--gold);font-weight:600}
+.gv{display:flex;align-items:baseline;gap:10px;margin-top:14px;color:#d8ddd9}
+.gv b{font-family:'Playfair Display';font-weight:400;font-size:3rem;color:var(--gold2);line-height:1}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.result{background:var(--cream);color:var(--g);padding:28px;position:relative}
+.result:before{content:"";position:absolute;inset:8px;border:1px solid #e3d6bd;pointer-events:none}
+.result .big{font-family:'Playfair Display';font-size:clamp(3rem,7vw,4.6rem);line-height:1;color:var(--g)}
+.result .big small{font-size:.32em;color:var(--mut);font-family:'Montserrat'}
+.trays{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.tray{width:44px;height:30px;background:linear-gradient(145deg,#d9c191,#b48f4f);border-radius:3px;position:relative;animation:pop .35s cubic-bezier(.3,1.6,.5,1) both}
+.tray:after{content:"";position:absolute;inset:4px;background:radial-gradient(circle,#4a2b1b 35%,transparent 40%) 0 0/8px 8px}
+@keyframes pop{from{transform:scale(0)}}
+.mix{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;font-size:.88rem;margin:12px 0 18px}
+.mix span b{font-weight:600}
+@media(max-width:900px){.cg{grid-template-columns:1fr}}
+
+/* marquee */
+.eyes{padding:90px 0 70px;overflow:hidden;background:var(--cream)}
+.mq{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite;margin-top:14px}
+.mq.rev{animation-direction:reverse}
+.mq img{width:240px;height:240px;object-fit:cover}
+@keyframes mq{to{transform:translateX(-50%)}}
+.eyes:hover .mq{animation-play-state:paused}
+@media(max-width:600px){.mq img{width:160px;height:160px}}
+
+/* about */
+.ag{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.duo{position:relative;height:520px}
+.duo img{position:absolute;object-fit:cover;box-shadow:0 40px 60px -35px #000}
+.duo .a{width:66%;height:82%;left:0;top:0}
+.duo .b{width:48%;height:52%;right:0;bottom:0;border:8px solid var(--g)}
+.duo .seal{position:absolute;left:58%;top:6%;width:92px;height:92px;border-radius:50%;background:var(--gold);color:var(--g);display:grid;place-items:center;text-align:center;font-size:.55rem;letter-spacing:.2em;font-weight:700;animation:spin 24s linear infinite}
+.quote{font-family:'Playfair Display';font-style:italic;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.3;color:var(--gold2);margin:18px 0;border-left:2px solid var(--gold);padding-left:18px}
+@media(max-width:900px){.ag{grid-template-columns:1fr}.duo{height:420px}}
+
+.visit{text-align:center;background:var(--cream)}
+.vcards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px auto;max-width:860px}
+.vcards div{background:#fff;border:1px solid #ece2cf;padding:22px}
+.vcards b{display:block;font-family:'Playfair Display';font-weight:400;font-size:1.3rem;color:var(--g)}
+.vcards span{font-size:.88rem;color:var(--mut);line-height:1.6}
+.natalnote{display:table;margin-left:auto!important;margin-right:auto!important;background:var(--red);color:#fff;padding:.6rem 1.2rem;margin:-10px 0 26px;font-size:.9rem;letter-spacing:.04em}.natalnote b{font-weight:700}
+.ndead{display:inline-flex;align-items:center;gap:8px;background:#fbe9e7;color:var(--red);border:1px solid #f0c9c4;padding:.45rem .9rem;font-size:.82rem;font-weight:600;margin-top:4px}
+@media(max-width:700px){.vcards{grid-template-columns:1fr}}
+footer{background:#0a1d18;color:#8f9c95;text-align:center;padding:26px 20px 40px;font-size:.8rem;letter-spacing:.06em}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}
+.wa svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="w" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.9 1.9 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7c1.8 1 3.8 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4z"/></symbol></svg>
+
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#top"><span class="mk">MK</span><div><b>Marcia Knop</b><small>DOCES FINOS</small></div></a>
+  <ul><li><a href="#vitrine">Vitrine</a></li><li><a href="#natal">Especial Natal</a></li><li><a href="#festa">Sua festa</a></li><li><a href="#sobre">Sobre</a></li></ul>
+  <a class="btn mini" href="https://wa.me/5548988207171?text=Ol%C3%A1%2C%20Marcia%21%20Vi%20teu%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank">Encomendar</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <canvas id="dust"></canvas>
+  <div class="wrap hg">
+    <div class="rv">
+      <div class="kick">Itacorubi · Florianópolis</div>
+      <h1 style="margin-top:1.1rem">Doces com <em>propósito</em><span class="vib">e sofisticação</span></h1>
+      <p>Brigadeiros e doces finos feitos um a um, com acabamento de joia, para casamentos, aniversários, presentes e eventos que merecem ser lembrados.</p>
+      <div class="ctas"><a class="btn" href="#vitrine">Conhecer a vitrine</a><a class="btn line" href="https://wa.me/5548988207171?text=Ol%C3%A1%2C%20Marcia%21%20Vi%20teu%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank"><svg><use href="#w"/></svg>Orçamento</a></div>
+      <div class="stats"><div><b>18,8 mil</b><span>seguidores</span></div><div><b>2.200+</b><span>publicações</span></div><div><b>Delivery</b><span>Floripa e região</span></div></div>
+    </div>
+    <div class="jewel rv"><i class="ring r3"></i><i class="ring"></i><i class="ring r2"></i><div class="disc"><img src="img/pomba.jpg" alt="Doce fino com pomba dourada"></div><div class="tag"><small>PEÇA ÚNICA</small><b>feito à mão</b></div></div>
+  </div>
+</header>
+
+<section class="vit dark" id="vitrine">
+  <div class="wrap">
+    <div class="rv" style="text-align:center"><div class="orn">✦</div><div class="kick">A vitrine</div><h2>O verdadeiro significado de <em>comer com os olhos</em></h2><p class="lead" style="margin:0 auto">Passa a lupa sobre cada doce e repara nos detalhes. Escolhe uma peça embaixo.</p></div>
+    <div class="vg">
+      <div class="case rv"><div class="lensbox" id="lensbox"><img id="vimg" alt=""><div class="lens" id="lens"></div></div><span class="hint">⌕ passa o dedo ou o mouse</span></div>
+      <div class="spec rv"><div class="num" id="vnum">01 / 10</div><h3 id="vname"></h3><p id="vdesc"></p>
+        <dl><dt>Acabamento</dt><dd id="vfin"></dd><dt>Ideal para</dt><dd id="vfor"></dd></dl>
+        <a class="btn" id="vbtn" href="#" target="_blank"><svg><use href="#w"/></svg>Quero na minha festa</a></div>
+    </div>
+    <div class="thumbs rv" id="thumbs"></div>
+  </div>
+</section>
+
+<section class="natal" id="natal">
+  <div class="wrap ng">
+    <div class="giftbox rv" id="giftbox">
+      <div class="gb"><div class="slots" id="slots"></div></div>
+      <div class="lid" id="lid"><div class="lb"><small>ESPECIAL</small><b>Natal</b><span>TOQUE PARA ABRIR</span></div></div>
+    </div>
+    <div class="rv">
+      <div class="kick" style="color:var(--red)">✦ Especial Natal · decorados</div>
+      <div class="ndead">🎄 Encomendas de Natal até 18/12 · mínimo 3 dias de antecedência</div>
+      <h2>Monte a caixa de <em>presente</em></h2>
+      <p class="lead">Ursinhos, renas, bonecos de neve, Papai Noel, presentinhos dourados e brigadeiros natalinos. Todos feitos com <b>brigadeiro ao leite</b> e <b>brigadeiro de Ninho</b>. Escolhe o tamanho e toca nos doces pra encher a tua caixa.</p>
+      <div class="price" id="price"></div>
+      <div class="picks" id="picks"></div>
+      <div class="total"><div><small id="tcount"></small><br><b id="tprice"></b></div><button class="link" id="tclear">esvaziar</button></div>
+      <a class="btn dk" id="tbtn" style="margin-top:18px" href="#" target="_blank"><svg><use href="#w"/></svg>Encomendar esta caixa</a>
+    </div>
+  </div>
+</section>
+
+<section class="calc dark" id="festa">
+  <div class="wrap cg">
+    <div class="rv">
+      <div class="kick">Planejando um evento?</div>
+      <h2>Quantos doces a tua <em>festa</em> precisa?</h2>
+      <p class="lead">Escolhe o tipo de evento e o número de convidados. A gente faz a conta pra ti.</p>
+      <div class="types" id="types"></div>
+      <div class="gv"><b id="gn">80</b><span>convidados</span></div>
+      <input type="range" id="guests" min="10" max="400" step="10" value="80">
+    </div>
+    <div class="result rv">
+      <div class="kick">Sugestão</div>
+      <div class="big" id="qty">400 <small>doces</small></div>
+      <div class="trays" id="trays"></div>
+      <div class="mix" id="mix"></div>
+      <p style="font-size:.78rem;color:var(--mut);margin-bottom:16px">Estimativa média de mercado. A Marcia confirma a quantidade ideal no teu orçamento.</p>
+      <a class="btn dk" id="cbtn" href="#" target="_blank"><svg><use href="#w"/></svg>Pedir orçamento</a>
+    </div>
+  </div>
+</section>
+
+<section class="eyes">
+  <div class="wrap rv" style="text-align:center"><div class="kick">Galeria</div><h2>Feitos pra <em>encantar</em></h2></div>
+  <div class="mq" id="mq1"></div><div class="mq rev" id="mq2"></div>
+</section>
+
+<section class="dark" id="sobre">
+  <div class="wrap ag">
+    <div class="duo rv"><img class="a" src="img/abraco.jpg" alt="Marcia abraçando um brigadeiro gigante"><img class="b" src="img/porta.jpg" alt="Marcia na porta do ateliê"><div class="seal">MARCIA<br>KNOP<br>✦</div></div>
+    <div class="rv">
+      <div class="kick">Quem faz</div>
+      <h2>Não é apenas <em>um trabalho.</em></h2>
+      <div class="quote">"Se a gente pudesse abraçar a nossa paixão por doces... seria exatamente assim!"</div>
+      <p class="lead">Cada doce sai do ateliê da Marcia no Itacorubi com propósito: ser o detalhe que as pessoas lembram depois da festa. Do brigadeiro clássico aos doces finos com acabamento dourado, tudo é feito à mão, peça por peça.</p>
+      <a class="btn" style="margin-top:22px" href="https://wa.me/5548988207171?text=Ol%C3%A1%2C%20Marcia%21%20Vi%20teu%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank"><svg><use href="#w"/></svg>Falar com a Marcia</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap rv">
+    <div class="orn">✦</div>
+    <h2>Orçamento, encomenda <em>e delivery</em></h2>
+    <div class="vcards"><div><b>Horário de atendimento</b><span>Segunda: 13h às 19h<br>Terça a sexta: 9h às 19h<br>Sábado: 10h às 13h</span></div><div><b>Encomendas</b><span>Com no mínimo 3 dias de antecedência, conforme disponibilidade da agenda<br>(48) 98820-7171</span></div><div><b>Entregas</b><span>Florianópolis e região<br>Ateliê no Itacorubi</span></div></div>
+    <div class="natalnote">🎄 Doces de Natal: encomendas até <b>18/12</b></div>
+    <a class="btn dk" href="https://wa.me/5548988207171?text=Ol%C3%A1%2C%20Marcia%21%20Vi%20teu%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank"><svg><use href="#w"/></svg>Fazer minha encomenda</a>
+  </div>
+</section>
+<footer>Marcia Knop Doces Finos® · Brigadeiros e doces finos · Itacorubi, Florianópolis/SC<br><span style="opacity:.7">Experiência digital produzida por @fluxo.negócios</span></footer>
+<a class="wa" href="https://wa.me/5548988207171?text=Ol%C3%A1%2C%20Marcia%21%20Vi%20teu%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank" aria-label="WhatsApp"><svg><use href="#w"/></svg></a>
+
+<script>
+const WA='https://wa.me/5548988207171',wa=t=>WA+'?text='+encodeURIComponent(t);const $=id=>document.getElementById(id);
+addEventListener('scroll',()=>$('nav').classList.toggle('on',scrollY>40));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const IM={pomba:'img/pomba.jpg',nozes:'img/nozes.jpg',pistache:'img/pistache.jpg',churros:'img/churros.jpg',ruby:'img/o_ruby.jpg',brulee:'img/brulee2.jpg',coracao:'img/coracao.jpg',brig:'img/brig.jpg',rosa:'img/o_rosas.jpg',quindim:'img/o_quindim.jpg',degust:'img/o_degust.jpg',mesa2:'img/o_mesa.jpg',borboleta:'img/borboleta.jpg',
+ n_urso:'img/n2_urso2.jpg',n_rena:'img/n2_rena.jpg',n_natalino:'img/n2_natalino.jpg',n_presente:'img/n2_presente.jpg',n_arvore:'img/n2_arvore.jpg',n_gorro:'img/n2_luva.jpg',n_boneco:'img/n2_boneco.jpg',n_noel:'img/n2_noel.jpg',n_azev:'img/n2_azev.jpg',flor:'img/o_flor.jpg',lascas:'img/o_lascas.jpg',natal1:'img/o_natal1.jpg',natal2:'img/o_natal2.jpg',sort5:'img/o_sortido.jpg',
+ g1:'img/sortido.jpg',g2:'img/pistcurl.jpg',g3:'img/flores.jpg',g4:'img/morango.jpg',g5:'img/ouro.jpg',g6:'img/caixa100.jpg',g7:'img/sortido3.jpg',g8:'img/churros2.jpg',g9:'img/mesa.jpg',g10:'img/coco.jpg',g11:'img/laranja.jpg',g12:'img/sortido2.jpg',g13:'img/nozchurros.jpg',g14:'img/azul.jpg'};
+
+// gold dust
+(function(){const c=$('dust'),x=c.getContext('2d');let W,H,P=[];function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}rs();addEventListener('resize',rs);
+ for(let i=0;i<70;i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*1.8+.4,v:Math.random()*.0006+.0002,p:Math.random()*6});
+ (function f(t){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.v;if(p.y<0)p.y=1;const a=.35+.35*Math.sin(t/700+p.p);x.fillStyle=`rgba(236,212,154,${a})`;x.beginPath();x.arc(p.x*W+Math.sin(t/2000+p.p)*12,p.y*H,p.r,0,7);x.fill()});requestAnimationFrame(f)})(0)})();
+
+// vitrine
+const V=[['pomba','Pomba dourada','Bombom branco coroado por uma pomba dourada. Delicado, simbólico, inesquecível.','Detalhe dourado esculpido','Batizados, casamentos e bodas'],
+ ['degust','Caixa Degustação','Vinte e cinco sabores numa caixa só: pistache, ruby, brûlée, florzinha, churros, coco e muito mais.','Um sabor diferente em cada cantinho','Presentear (ou se presentear)'],
+ ['nozes','Nozes douradas','Cobertura branca lisinha com uma noz banhada em dourado no topo.','Noz dourada','Casamentos e mesas clássicas'],
+ ['pistache','Pistache','Envolto em pistache picado: crocante, intenso e lindo de ver.','Pistache picado','Quem ama sabores marcantes'],
+ ['churros','Churros','Açúcar com canela e roseta de doce de leite. Conforto em forma de doce.','Roseta de doce de leite','Aniversários e caixas de presente'],
+ ['ruby','Ruby','Lascas de chocolate rosado, como pétalas. Romântico do primeiro olhar.','Lascas de chocolate rosado','Chás, noivados e 15 anos'],
+ ['brulee','Brûlée','Casquinha caramelizada e brilhante, que estala na primeira mordida.','Açúcar caramelizado','Mesas elegantes e corporativas'],
+ ['coracao','Coração','Açucarado e macio, com um coração dourado desenhado à mão.','Coração dourado','Dia dos Namorados e declarações'],
+ ['brig','Brigadeiro de chocolate','O clássico em versão fina, coberto de lascas de chocolate.','Lascas de chocolate','Toda festa (sempre!)'],
+ ['flor','Florzinha bicolor','Pétalas em dois tons com uma pérola dourada no centro. Delicada e diferente de tudo.','Pétalas modeladas e pérola dourada','Casamentos, chás e mesas de doces finos'],
+ ['lascas','Lascas de caramelo','Coberto de lascas cor de caramelo, com cristais por cima que dão um charme a mais.','Lascas e cristais','Mesas elegantes e caixas de presente'],
+ ['quindim','Quindim','Amarelinho, brilhante e com aquela base de coco que derrete na boca.','Brilho espelhado','Mesas clássicas e quem ama doce de vó'],
+ ['rosa','Rosas modeladas','Docinhos em forma de rosa, em tons de rosa, baunilha e chocolate.','Modelados à mão, pétala por pétala','Casamentos, chás e lembrancinhas'],
+ ['mesa2','Mesa de doces finos','Cerejas, nozes douradas e brigadeiros lado a lado: a mesa que todo mundo fotografa.','Composição para eventos','Casamentos e festas especiais'],
+ ['borboleta','Coleção flores e borboletas','Florzinhas e borboletas em tons pastel, uma mesa de primavera.','Flores e borboletas modeladas','Chás de bebê, 15 anos e aniversários']];
+let vi=0;const lb=$('lensbox'),lens=$('lens'),vimg=$('vimg'),th=$('thumbs');
+V.forEach((v,i)=>{const b=document.createElement('button');b.innerHTML=`<img src="${IM[v[0]]}" alt="${v[1]}">`;b.onclick=()=>{vs(i);clearInterval(auto)};th.appendChild(b)});
+function vs(i){vi=i;const v=V[i];vimg.style.opacity=0;setTimeout(()=>{vimg.src=IM[v[0]];vimg.style.opacity=1},180);lens.style.backgroundImage=`url(${IM[v[0]]})`;
+ $('vnum').textContent=String(i+1).padStart(2,'0')+' / '+V.length;$('vname').textContent=v[1];$('vdesc').textContent=v[2];$('vfin').textContent=v[3];$('vfor').textContent=v[4];
+ $('vbtn').href=wa(`Olá, Marcia! Vi teu site e me apaixonei pelo doce "${v[1]}". Quero um orçamento!`);
+ [...th.children].forEach((b,k)=>b.classList.toggle('on',k===i))}
+vs(0);let auto=setInterval(()=>vs((vi+1)%V.length),4200);
+function mv(e){const r=lb.getBoundingClientRect(),p=e.touches?e.touches[0]:e,x=p.clientX-r.left,y=p.clientY-r.top,Z=2.6;
+ lens.style.left=x+'px';lens.style.top=y+'px';lens.style.backgroundSize=`${r.width*Z}px ${r.height*Z}px`;const lw=lens.offsetWidth/2;lens.style.backgroundPosition=`${-(x*Z-lw)}px ${-(y*Z-lw)}px`}
+lb.addEventListener('mousemove',e=>{mv(e);clearInterval(auto)});lb.addEventListener('touchstart',e=>{lb.classList.add('touch');mv(e);clearInterval(auto)},{passive:true});lb.addEventListener('touchmove',e=>{e.preventDefault();mv(e)},{passive:false});lb.addEventListener('touchend',()=>lb.classList.remove('touch'));
+
+// natal box
+const PR=[[2,12],[4,22],[6,32],[10,52],[16,85],[25,120],[50,230]];
+const ND=[['n_urso','Ursinho'],['n_rena','Rena'],['n_boneco','Boneco de neve'],['n_noel','Papai Noel'],['n_presente','Presente'],['n_natalino','Natalino'],['n_arvore','Arvorezinha'],['n_gorro','Luvinha'],['n_azev','Azevinho']];
+let sz=10,bx=[];[0,1,2,3,4,5,6,7,8,2].forEach(i=>bx.push(ND[i]));const slots=$('slots');
+PR.forEach(([n,p])=>{const b=document.createElement('button');b.innerHTML=`<b>${n}</b><span>R$${p}</span>`;b.onclick=()=>{sz=n;bx=bx.slice(0,n);[...$('price').children].forEach(x=>x.classList.toggle('on',x===b));nd()};$('price').appendChild(b)});
+ND.forEach(d=>{const b=document.createElement('button');b.innerHTML=`<img src="${IM[d[0]]}" alt="">${d[1]}`;b.onclick=()=>{$('giftbox').classList.add('open');const add=sz>=25?5:1;for(let i=0;i<add&&bx.length<sz;i++)bx.push(d);nd(true)};$('picks').appendChild(b)});
+function nd(an){[...$('price').children].forEach((x,i)=>x.classList.toggle('on',PR[i][0]===sz));
+ const show=Math.min(sz,25),cols=sz<=2?2:sz<=4?2:sz<=6?3:sz<=10?5:sz<=16?4:5;slots.style.gridTemplateColumns=`repeat(${cols},1fr)`;
+ const per=sz/show;slots.innerHTML='';for(let i=0;i<show;i++){const idx=Math.floor(i*per),d=bx[idx];const s=document.createElement('div');s.className='slot';if(d)s.innerHTML=`<img src="${IM[d[0]]}" alt="" style="${an&&idx>=bx.length-(sz>=25?5:1)?'':'animation:none'}">`;slots.appendChild(s)}
+ const p=PR.find(x=>x[0]===sz)[1];$('tprice').textContent='R$ '+p;$('tcount').textContent=`${bx.length} de ${sz} doces escolhidos${sz>=25?' (cada toque = 5)':''}`;
+ const cnt={};bx.forEach(d=>cnt[d[1]]=(cnt[d[1]]||0)+1);
+ $('tbtn').href=wa(`Olá, Marcia! Vi teu site e quero a Caixa Especial Natal com ${sz} doces (R$${p}).${bx.length?' Escolhi: '+Object.entries(cnt).map(([k,v])=>v+' '+k).join(', ')+(bx.length<sz?' e o resto a teu critério.':'.'):''}`)}
+$('tclear').onclick=()=>{bx=[];nd()};$('lid').onclick=()=>$('giftbox').classList.add('open');
+nd();new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(()=>$('giftbox').classList.add('open'),1300)}},{threshold:.5}).observe($('giftbox'));
+
+// party calc
+const T=[['Aniversário',4,['Brigadeiros clássicos',.5],['Doces finos',.5]],['Casamento',6,['Doces finos',.7],['Brigadeiros clássicos',.3]],['Chá / batizado',4,['Doces finos',.6],['Brigadeiros clássicos',.4]],['Corporativo',3,['Doces finos',.5],['Brigadeiros clássicos',.5]]];
+let ti=0;T.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t[0];b.className=i?'':'on';b.onclick=()=>{ti=i;[...$('types').children].forEach(x=>x.classList.toggle('on',x===b));calc()};$('types').appendChild(b)});
+let lastTr=0;function calc(){const g=+$('guests').value,t=T[ti],q=Math.ceil(g*t[1]/10)*10;$('gn').textContent=g;$('qty').innerHTML=`${q} <small>doces · ${t[1]} por convidado</small>`;
+ const n=Math.ceil(q/50),tr=$('trays');if(n!==lastTr){tr.innerHTML='';for(let i=0;i<n;i++){const d=document.createElement('i');d.className='tray';d.style.animationDelay=i*25+'ms';tr.appendChild(d)}lastTr=n}
+ $('mix').innerHTML=[t[2],t[3]].map(m=>`<span><b>${Math.round(q*m[1]/10)*10}</b> ${m[0].toLowerCase()}</span>`).join('')+`<span style="grid-column:1/-1;color:var(--mut)">≈ ${n} bandeja${n>1?'s':''} de 50</span>`;
+ $('cbtn').href=wa(`Olá, Marcia! Vi teu site e quero um orçamento: ${t[0].toLowerCase()} para ${g} convidados (sugestão de ${q} doces).`)}
+$('guests').oninput=calc;calc();
+
+// marquee
+const G=['degust','natal1','rosa','g4','sort5','mesa2','g7'],G2=['g8','quindim','natal2','ruby','flor','g13','g14'];
+[[G,'mq1'],[G2,'mq2']].forEach(([a,id])=>{$(id).innerHTML=[...a,...a].map(k=>`<img src="${IM[k]}" alt="" loading="lazy">`).join('')});
+</script>
+</body>
+</html>
