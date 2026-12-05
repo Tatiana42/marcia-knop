@@ -112,7 +112,7 @@ nav .mini{padding:.65rem 1.1rem}
 .picks{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
 .picks button{border:0;background:transparent;padding:0;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.66rem;font-weight:600;color:var(--g);letter-spacing:.04em}
 .picks img{width:100%;aspect-ratio:1/1;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 8px 16px -10px rgba(0,0,0,.6);transition:.2s}
-.picks button:active img{transform:scale(.9)}
+.picks button{cursor:default}.pickt{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--gold);margin:4px 0 10px}
 .giftbox{position:relative;perspective:1200px}
 .gb{position:relative;background:linear-gradient(145deg,#13342b,#0b221c);padding:22px;box-shadow:0 50px 80px -40px rgba(14,38,32,.9)}
 .gb:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:26px;transform:translateX(-50%);background:linear-gradient(90deg,#8c1f22,#b83236,#8c1f22);opacity:.0;transition:.6s}
@@ -133,7 +133,7 @@ nav .mini{padding:.65rem 1.1rem}
 .total b{font-family:'Playfair Display';font-weight:500;font-size:2.2rem;color:var(--g);line-height:1}
 .total small{color:var(--mut);font-size:.8rem}
 .link{border:0;background:none;color:var(--mut);text-decoration:underline;font-size:.78rem}
-@media(max-width:900px){.ng{grid-template-columns:1fr}.picks{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.ng{grid-template-columns:1fr}.picks{grid-template-columns:repeat(5,1fr);gap:6px}.picks button{font-size:.56rem}}
 
 /* party calc */
 .calc{background:var(--g2)}
@@ -233,11 +233,11 @@ footer{background:#0a1d18;color:#8f9c95;text-align:center;padding:26px 20px 40px
     <div class="rv">
       <div class="kick" style="color:var(--red)">✦ Especial Natal · decorados</div>
       <div class="ndead">🎄 Encomendas de Natal até 18/12 · mínimo 3 dias de antecedência</div>
-      <h2>Monte a caixa de <em>presente</em></h2>
-      <p class="lead">Ursinhos, renas, bonecos de neve, Papai Noel, presentinhos dourados e brigadeiros natalinos. Todos feitos com <b>brigadeiro ao leite</b> e <b>brigadeiro de Ninho</b>. Escolhe o tamanho e toca nos doces pra encher a tua caixa.</p>
+      <h2>Escolha o tamanho da <em>caixa</em></h2>
+      <p class="lead">Ursinhos, renas, bonecos de neve, Papai Noel, presentinhos dourados e brigadeiros natalinos. Todos feitos com <b>brigadeiro ao leite</b> e <b>brigadeiro de Ninho</b>. Tu escolhe o tamanho e a Marcia monta a caixa sortida, com todo o capricho.</p>
       <div class="price" id="price"></div>
-      <div class="picks" id="picks"></div>
-      <div class="total"><div><small id="tcount"></small><br><b id="tprice"></b></div><button class="link" id="tclear">esvaziar</button></div>
+      <div class="pickt">O que pode vir na tua caixa ✦</div><div class="picks" id="picks"></div>
+      <div class="total"><div><small id="tcount"></small><br><b id="tprice"></b></div></div>
       <a class="btn dk" id="tbtn" style="margin-top:18px" href="#" target="_blank"><svg><use href="#w"/></svg>Encomendar esta caixa</a>
     </div>
   </div>
@@ -338,16 +338,15 @@ lb.addEventListener('mousemove',e=>{mv(e);clearInterval(auto)});lb.addEventListe
 // natal box
 const PR=[[2,12],[4,22],[6,32],[10,52],[16,85],[25,120],[50,230]];
 const ND=[['n_urso','Ursinho'],['n_rena','Rena'],['n_boneco','Boneco de neve'],['n_noel','Papai Noel'],['n_presente','Presente'],['n_natalino','Natalino'],['n_arvore','Arvorezinha'],['n_gorro','Luvinha'],['n_azev','Azevinho']];
-let sz=10,bx=[];[0,1,2,3,4,5,6,7,8,2].forEach(i=>bx.push(ND[i]));const slots=$('slots');
-PR.forEach(([n,p])=>{const b=document.createElement('button');b.innerHTML=`<b>${n}</b><span>R$${p}</span>`;b.onclick=()=>{sz=n;bx=bx.slice(0,n);[...$('price').children].forEach(x=>x.classList.toggle('on',x===b));nd()};$('price').appendChild(b)});
-ND.forEach(d=>{const b=document.createElement('button');b.innerHTML=`<img src="${IM[d[0]]}" alt="">${d[1]}`;b.onclick=()=>{$('giftbox').classList.add('open');const add=sz>=25?5:1;for(let i=0;i<add&&bx.length<sz;i++)bx.push(d);nd(true)};$('picks').appendChild(b)});
+let sz=10;const slots=$('slots');
+PR.forEach(([n,p])=>{const b=document.createElement('button');b.innerHTML=`<b>${n}</b><span>R$${p}</span>`;b.onclick=()=>{sz=n;$('giftbox').classList.add('open');nd(true)};$('price').appendChild(b)});
+ND.forEach(d=>{const b=document.createElement('button');b.tabIndex=-1;b.innerHTML=`<img src="${IM[d[0]]}" alt="">${d[1]}`;$('picks').appendChild(b)});
 function nd(an){[...$('price').children].forEach((x,i)=>x.classList.toggle('on',PR[i][0]===sz));
  const show=Math.min(sz,25),cols=sz<=2?2:sz<=4?2:sz<=6?3:sz<=10?5:sz<=16?4:5;slots.style.gridTemplateColumns=`repeat(${cols},1fr)`;
- const per=sz/show;slots.innerHTML='';for(let i=0;i<show;i++){const idx=Math.floor(i*per),d=bx[idx];const s=document.createElement('div');s.className='slot';if(d)s.innerHTML=`<img src="${IM[d[0]]}" alt="" style="${an&&idx>=bx.length-(sz>=25?5:1)?'':'animation:none'}">`;slots.appendChild(s)}
- const p=PR.find(x=>x[0]===sz)[1];$('tprice').textContent='R$ '+p;$('tcount').textContent=`${bx.length} de ${sz} doces escolhidos${sz>=25?' (cada toque = 5)':''}`;
- const cnt={};bx.forEach(d=>cnt[d[1]]=(cnt[d[1]]||0)+1);
- $('tbtn').href=wa(`Olá, Marcia! Vi teu site e quero a Caixa Especial Natal com ${sz} doces (R$${p}).${bx.length?' Escolhi: '+Object.entries(cnt).map(([k,v])=>v+' '+k).join(', ')+(bx.length<sz?' e o resto a teu critério.':'.'):''}`)}
-$('tclear').onclick=()=>{bx=[];nd()};$('lid').onclick=()=>$('giftbox').classList.add('open');
+ slots.innerHTML='';for(let i=0;i<show;i++){const d=ND[(i*4)%ND.length];const s=document.createElement('div');s.className='slot';s.innerHTML=`<img src="${IM[d[0]]}" alt="" style="${an?'animation-delay:'+(i*40)+'ms;animation-fill-mode:both':'animation:none'}">`;slots.appendChild(s)}
+ const p=PR.find(x=>x[0]===sz)[1];$('tprice').textContent='R$ '+p;$('tcount').textContent=`Caixa com ${sz} doces sortidos`;
+ $('tbtn').href=wa(`Olá, Marcia! Vi teu site e quero a Caixa Especial Natal com ${sz} doces (R$${p}).`)}
+$('lid').onclick=()=>$('giftbox').classList.add('open');
 nd();new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(()=>$('giftbox').classList.add('open'),1300)}},{threshold:.5}).observe($('giftbox'));
 
 // party calc
