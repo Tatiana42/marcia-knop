@@ -100,6 +100,22 @@ nav .mini{padding:.65rem 1.1rem}
 .thumbs img{width:100%;height:100%;object-fit:cover}
 @media(max-width:900px){.vg{grid-template-columns:1fr}.lens{width:130px;height:130px}}
 
+/* cartazes */
+.fly{margin-top:clamp(60px,8vw,100px)}
+.flyg{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
+.flyg figure{margin:0;background:#fff;box-shadow:0 30px 60px -36px rgba(0,0,0,.45)}
+.fz{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
+.fz img{width:100%;aspect-ratio:1279/1600;object-fit:cover;transition:transform .8s}
+.fz:hover img{transform:scale(1.03)}
+.flyg figcaption{padding:18px 20px 22px;display:grid;gap:6px}
+.flyg figcaption b{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:500;color:var(--g)}
+.flyg figcaption span{font-size:.9rem;opacity:.75}
+.flyg figcaption .btn{justify-self:start;margin-top:8px}
+.zoom{position:fixed;inset:0;z-index:200;background:rgba(10,20,14,.94);display:none;align-items:center;justify-content:center;padding:20px}
+.zoom.on{display:flex}
+.zoom img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 30px 80px #000}
+.zx{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#000;font-size:1.2rem;cursor:pointer}
+@media(max-width:700px){.flyg{grid-template-columns:1fr}}
 /* natal */
 .natal{background:var(--cream)}
 .ng{display:grid;grid-template-columns:.95fr 1.05fr;gap:50px;align-items:center}
@@ -241,6 +257,16 @@ footer{background:#0a1d18;color:#8f9c95;text-align:center;padding:26px 20px 40px
       <a class="btn dk" id="tbtn" style="margin-top:18px" href="#" target="_blank"><svg><use href="#w"/></svg>Encomendar esta caixa</a>
     </div>
   </div>
+  <div class="wrap fly">
+    <div class="rv" style="text-align:center"><div class="kick" style="color:var(--red);justify-content:center">✦ Também para o Natal</div><h2 style="margin-bottom:8px">Caixas de <em>presente</em></h2><p class="lead" style="margin:0 auto">Toque no cartaz para ver em tamanho grande.</p></div>
+    <div class="flyg">
+      <figure class="rv"><button class="fz" data-z="img/f_degust.jpg" aria-label="Ampliar cartaz da Caixa Degustação"><img src="img/f_degust.jpg" alt="Cartaz da Caixa Degustação de Natal: caixa 16 R$85, caixa 25 R$120, caixa 50 R$230" loading="lazy"></button>
+        <figcaption><b>Caixa Degustação</b><span>Doces selecionados de acordo com a produção do dia · 16, 25 ou 50 doces</span><a class="btn dk" href="https://wa.me/5548988207171?text=Ol%C3%A1%2C%20Marcia%21%20Vi%20teu%20site%20e%20quero%20a%20Caixa%20Degusta%C3%A7%C3%A3o%20de%20Natal%20%2816%2C%2025%20ou%2050%20doces%29." target="_blank" rel="noopener"><svg><use href="#w"/></svg>Encomendar</a></figcaption></figure>
+      <figure class="rv"><button class="fz" data-z="img/f_quindim.jpg" aria-label="Ampliar cartaz da Caixa Presente Quindins"><img src="img/f_quindim.jpg" alt="Cartaz da Caixa Presente Quindins: caixa 16 R$85, caixa 25 R$120, caixa 50 R$230" loading="lazy"></button>
+        <figcaption><b>Caixa Presente Quindins</b><span>Quindins com laço dourado MK · 16, 25 ou 50 unidades</span><a class="btn dk" href="https://wa.me/5548988207171?text=Ol%C3%A1%2C%20Marcia%21%20Vi%20teu%20site%20e%20quero%20a%20Caixa%20Presente%20de%20Quindins%20%2816%2C%2025%20ou%2050%29." target="_blank" rel="noopener"><svg><use href="#w"/></svg>Encomendar</a></figcaption></figure>
+    </div>
+  </div>
+  <div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Cartaz ampliado"><button class="zx" aria-label="Fechar">✕</button><img id="zimg" alt=""></div>
 </section>
 
 <section class="calc dark" id="festa">
@@ -335,6 +361,9 @@ function mv(e){const r=lb.getBoundingClientRect(),p=e.touches?e.touches[0]:e,x=p
  lens.style.left=x+'px';lens.style.top=y+'px';lens.style.backgroundSize=`${r.width*Z}px ${r.height*Z}px`;const lw=lens.offsetWidth/2;lens.style.backgroundPosition=`${-(x*Z-lw)}px ${-(y*Z-lw)}px`}
 lb.addEventListener('mousemove',e=>{mv(e);clearInterval(auto)});lb.addEventListener('touchstart',e=>{lb.classList.add('touch');mv(e);clearInterval(auto)},{passive:true});lb.addEventListener('touchmove',e=>{e.preventDefault();mv(e)},{passive:false});lb.addEventListener('touchend',()=>lb.classList.remove('touch'));
 
+// cartazes
+document.querySelectorAll('.fz').forEach(b=>b.onclick=()=>{$('zimg').src=b.dataset.z;$('zoom').classList.add('on')});
+$('zoom').onclick=()=>$('zoom').classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')$('zoom').classList.remove('on')});
 // natal box
 const PR=[[2,12],[4,22],[6,32],[10,52],[16,85],[25,120],[50,230]];
 const ND=[['n_urso','Ursinho'],['n_rena','Rena'],['n_boneco','Boneco de neve'],['n_noel','Papai Noel'],['n_presente','Presente'],['n_natalino','Natalino'],['n_arvore','Arvorezinha'],['n_gorro','Luvinha'],['n_azev','Azevinho']];
